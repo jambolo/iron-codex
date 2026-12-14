@@ -1,0 +1,7 @@
+D4Guides entries not included
+=============================
+- 34 leveling builds (slugs ending in "-leveling") on the class pages.
+- Variant "Leveling" of sorcerer-bl-lightning-by-xxxshlxxx (a leveling stage inside an endgame build).
+- Legendary aspects (only unique and mythic items are recorded). Generic "Ancestral Horadric Seal" entries.
+Included although not by D4Guides staff: sorcerer-bl-lightning-by-xxxshlxxx (author_label COMMUNITY BUILDS); it appeared on the Meta tab list.
+All 57 endgame builds carry "Season 16" in their title.

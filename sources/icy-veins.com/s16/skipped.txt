@@ -1,0 +1,6 @@
+Builds listed on Icy Veins but excluded
+=======================================
+Not updated for Season 16 (title/changelog says another season):
+- evade-eagle-spiritborn-build   (title Season 13; last changelog April 2026)
+- touch-of-death-spiritborn-build (title Season 15; last changelog 2026-09-15)
+Leveling builds (23 of 71 links on the class pages) were not crawled.

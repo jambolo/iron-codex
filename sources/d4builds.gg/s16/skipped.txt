@@ -1,0 +1,8 @@
+Dropped builds (Season 15 label; URL path under https://d4builds.gg/builds/):
+ancients-barbarian-endgame, blazing-scream-warlock-endgame, blood-wave-necromancer-endgame, shred-druid-endgame,
+storm-strike-druid-endgame, tornado-druid-endgame, hota-barbarian-endgame, clash-paladin-endgame,
+crackling-energy-sorcerer-endgame, crushing-hand-spiritborn-endgame, earth-spike-druid-endgame, fireball-sorcerer-endgame,
+heartseeker-rogue-endgame, rend-barbarian-endgame, payback-spiritborn-endgame, profane-sentinel-warlock-endgame,
+rake-spiritborn-endgame, rock-splitter-spiritborn-endgame
+Dropped as Season 15 (title S15, updated 2026-11-29): penetrating-shot-rogue-endgame
+Dropped variants: 14 named "S13" and 1 named "S15" inside Season 16 builds.

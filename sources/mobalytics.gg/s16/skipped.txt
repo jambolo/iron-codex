@@ -1,0 +1,5 @@
+Mobalytics builds not included
+==============================
+Only the "Verified Builds" list (https://mobalytics.gg/diablo-4/builds; tags: Verified, Season 16, End Game) was collected: 86 builds, all of them.
+Not collected: Creator Builds and Community Builds tabs, and Leveling builds.
+Ignored equipment types: aspects, chaos perks, triad powers, elixirs/incenses, divine gifts. The generic "Seal" placeholder (110 slots) was skipped.
