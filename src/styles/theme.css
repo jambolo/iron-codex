@@ -535,3 +535,8 @@ a:hover {
   font-size: 0.875rem;
   text-align: center;
 }
+
+.ic-footer__version {
+  margin: 0.75rem 0 0;
+  font-size: 0.75rem;
+}

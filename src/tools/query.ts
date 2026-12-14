@@ -32,7 +32,8 @@ Options:
   -u, --url            print each build's url
       --json           print the result as JSON
       --data <dir>     database directory (default: public/data)
-  -h, --help           show this help`;
+  -h, --help           show this help
+  -v, --version        show the version`;
 
 // Annotated as a never-returning type, so a bare `if (bad) fail(...)` narrows what follows.
 const fail: (msg: string) => never = (msg) => {
@@ -54,6 +55,7 @@ function parse() {
         json: { type: 'boolean', default: false },
         data: { type: 'string', default: 'public/data' },
         help: { type: 'boolean', short: 'h', default: false },
+        version: { type: 'boolean', short: 'v', default: false },
       },
     });
   } catch (e) {
@@ -65,6 +67,13 @@ const { values, positionals } = parse();
 
 if (values.help) {
   console.log(USAGE);
+  process.exit(0);
+}
+
+if (values.version) {
+  // package.json is two levels up from both src/tools and dist/tools
+  const pkg = JSON.parse(readFileSync(new URL('../../package.json', import.meta.url), 'utf8')) as { version: string };
+  console.log(pkg.version);
   process.exit(0);
 }
 
