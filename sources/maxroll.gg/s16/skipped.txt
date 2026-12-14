@@ -1,0 +1,6 @@
+Maxroll builds and items not included
+=====================================
+Collected: all 82 guides linked from https://maxroll.gg/d4/build-guides whose slug does not contain "level". Each carries the tags "Endgame" and "Season 16 - Tyrael's Gambit" (Auradin has only those two tags and no class tag).
+Not collected: leveling guides (slug contains "level"). Their names were not saved.
+Not recorded: legendary items and aspects, generic rare/magic charms, and non-mythic seals. The only named non-mythic seal is "Alchemy", in the Starter variant of Rapid Fire Rogue, Dance of Knives Rogue and Sever Necromancer.
+Variants without item records: the Starter variant of Lightning Storm Druid and Stinger Spiritborn has no unique items; it is listed in builds.jsonl only.
