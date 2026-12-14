@@ -180,8 +180,7 @@ const WEAPON_POSITIONS: [RegExp, Slot | 'main' | 'off'][] = [
   [/bludgeon/i, 'Bludgeoning Weapon'],
   [/slashing|slicing/i, 'Slashing Weapon'],
   [/ranged|\bbow\b/i, 'Ranged Weapon'],
-  [/dual.?wield.*(#|\b)1\b/i, 'Dual-Wield Weapon 1'],
-  [/dual.?wield.*(#|\b)2\b/i, 'Dual-Wield Weapon 2'],
+  [/dual.?wield/i, 'Dual-Wield Weapon'],
   [/off-?hand|shield|totem|focus/i, 'off'],
   [/main ?hand|weapon|axe|mace|sword|staff|dagger|wand|scythe|flail|polearm/i, 'main'],
 ];
@@ -194,15 +193,13 @@ export function normalizeSlot(cls: ClassName, slot: string, statSlot = ''): Slot
   if (pos === undefined) return undefined;
   const dualWield = cls === 'barbarian' || cls === 'rogue';
   const out: Slot =
-    pos === 'main'
-      ? dualWield
-        ? 'Dual-Wield Weapon 1'
-        : 'Weapon'
-      : pos === 'off'
-        ? dualWield
-          ? 'Dual-Wield Weapon 2'
-          : 'Offhand'
-        : pos;
+    dualWield && (pos === 'main' || pos === 'off')
+      ? 'Dual-Wield Weapon'
+      : pos === 'main'
+        ? 'Weapon'
+        : pos === 'off'
+          ? 'Offhand'
+          : pos;
   return WEAPON_SLOTS[cls].includes(out) ? out : undefined;
 }
 

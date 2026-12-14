@@ -108,8 +108,8 @@ The standard slots are Helm, Chest Armor, Gloves, Pants, Boots, Amulet, Ring, Ch
 
 | Class | Weapon slots |
 | --- | --- |
-| barbarian | Bludgeoning Weapon, Slashing Weapon, Dual-Wield Weapon 1, Dual-Wield Weapon 2 |
-| rogue | Dual-Wield Weapon 1, Dual-Wield Weapon 2, Ranged Weapon |
+| barbarian | Bludgeoning Weapon, Slashing Weapon, Dual-Wield Weapon |
+| rogue | Dual-Wield Weapon, Ranged Weapon |
 | druid, necromancer, paladin, sorcerer, warlock | Weapon, Offhand |
 | spiritborn | Weapon |
 

@@ -230,11 +230,11 @@ describe('foldName', () => {
 
 describe('normalizeSlot', () => {
   it.each([
-    ['barbarian', 'Main Hand', 'Main Hand', 'Dual-Wield Weapon 1'],
-    ['barbarian', 'Sword', 'Offhand', 'Dual-Wield Weapon 2'],
+    ['barbarian', 'Main Hand', 'Main Hand', 'Dual-Wield Weapon'],
+    ['barbarian', 'Sword', 'Offhand', 'Dual-Wield Weapon'],
     ['barbarian', 'Polearm', 'Slicing Weapon', 'Slashing Weapon'],
     ['barbarian', 'Two-Handed Bludgeoning', undefined, 'Bludgeoning Weapon'],
-    ['rogue', 'Dual-Wielded Weapon Slot #2', undefined, 'Dual-Wield Weapon 2'],
+    ['rogue', 'Dual-Wielded Weapon Slot #2', undefined, 'Dual-Wield Weapon'],
     ['rogue', 'Bow', 'Ranged Weapon', 'Ranged Weapon'],
     ['druid', 'Totem', 'Offhand', 'Offhand'],
     ['sorcerer', 'Wand or Sword', undefined, 'Weapon'],

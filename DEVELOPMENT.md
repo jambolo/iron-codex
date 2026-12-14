@@ -185,12 +185,12 @@ Mythic is a property a unique item can have, not a separate item: a `mythic_uniq
 
 | Class                                           | Weapon slots                                                                       |
 | ----------------------------------------------- | ---------------------------------------------------------------------------------- |
-| barbarian                                       | `Bludgeoning Weapon`, `Slashing Weapon`, `Dual-Wield Weapon 1`, `Dual-Wield Weapon 2` |
-| rogue                                           | `Dual-Wield Weapon 1`, `Dual-Wield Weapon 2`, `Ranged Weapon`                      |
+| barbarian                                       | `Bludgeoning Weapon`, `Slashing Weapon`, `Dual-Wield Weapon`                         |
+| rogue                                           | `Dual-Wield Weapon`, `Ranged Weapon`                                               |
 | druid, necromancer, paladin, sorcerer, warlock  | `Weapon`, `Offhand`                                                                |
 | spiritborn                                      | `Weapon`                                                                           |
 
-`normalizeSlot` in `src/tools/season-db.ts` maps each source's slot and `stat_slot` names to these. For barbarian and rogue, a main hand is `Dual-Wield Weapon 1` and an offhand is `Dual-Wield Weapon 2`. A slot it can't map, or a weapon slot the class doesn't have, is an error. The weapon type some sources give (e.g. maxroll's `Dagger`) is dropped.
+`normalizeSlot` in `src/tools/season-db.ts` maps each source's slot and `stat_slot` names to these. For barbarian and rogue, a main hand or offhand is `Dual-Wield Weapon`; the two dual-wield slots are interchangeable, as are the two ring slots. A slot it can't map, or a weapon slot the class doesn't have, is an error. The weapon type some sources give (e.g. maxroll's `Dagger`) is dropped.
 
 **Stat**
 

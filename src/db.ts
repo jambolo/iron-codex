@@ -35,8 +35,7 @@ export const SLOTS = [
   'Offhand',
   'Bludgeoning Weapon',
   'Slashing Weapon',
-  'Dual-Wield Weapon 1',
-  'Dual-Wield Weapon 2',
+  'Dual-Wield Weapon',
   'Ranged Weapon',
   'Charm',
   'Seal',
@@ -45,11 +44,11 @@ export type Slot = (typeof SLOTS)[number];
 
 // Weapon slots each class has; every class also has the armor, jewelry and talisman slots.
 export const WEAPON_SLOTS: Record<ClassName, readonly Slot[]> = {
-  barbarian: ['Bludgeoning Weapon', 'Slashing Weapon', 'Dual-Wield Weapon 1', 'Dual-Wield Weapon 2'],
+  barbarian: ['Bludgeoning Weapon', 'Slashing Weapon', 'Dual-Wield Weapon'],
   druid: ['Weapon', 'Offhand'],
   necromancer: ['Weapon', 'Offhand'],
   paladin: ['Weapon', 'Offhand'],
-  rogue: ['Dual-Wield Weapon 1', 'Dual-Wield Weapon 2', 'Ranged Weapon'],
+  rogue: ['Dual-Wield Weapon', 'Ranged Weapon'],
   sorcerer: ['Weapon', 'Offhand'],
   spiritborn: ['Weapon'],
   warlock: ['Weapon', 'Offhand'],
