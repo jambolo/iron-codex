@@ -1,6 +1,6 @@
 {
   "name": "iron-codex",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Iron Codex: find every build that uses your unique, mythic unique, or talisman seal",
   "main": "dist/index.js",
   "scripts": {
