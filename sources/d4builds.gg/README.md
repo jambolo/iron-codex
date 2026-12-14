@@ -18,3 +18,6 @@ Filtering applied
 - Builds labelled Season 15 / (S15) were dropped (18 builds, listed in s16/skipped.txt).
 - Variants named S13 / S15 inside Season 16 builds were dropped (15 variants).
 - Penetrating Shot Rogue: titled (S15), last updated 2026-11-29 (a Season 15 build despite the Season 16 selector); dropped.
+
+Verification
+- Re-scraped 2026-12-13: 64 builds on the site, 45 kept after the season filter above. The 45 builds and 565 item records matched the repo exactly; nothing was changed.
