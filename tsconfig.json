@@ -18,7 +18,8 @@
     "isolatedModules": true,
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "lib": ["esnext", "dom", "dom.iterable"]
   },
   "include": ["src"],
   "exclude": ["**/*.test.ts"]

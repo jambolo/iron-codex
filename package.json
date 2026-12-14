@@ -10,7 +10,11 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "docs": "typedoc src/index.ts"
+    "docs": "typedoc src/index.ts",
+    "dev": "vite",
+    "build:web": "vite build",
+    "preview": "vite preview",
+    "tool:greet": "node dist/tools/greet.js"
   },
   "keywords": [],
   "author": "",
@@ -34,6 +38,7 @@
     "typedoc": "^0.28.20",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.75.0",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2"
   }
 }
