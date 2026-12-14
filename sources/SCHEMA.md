@@ -70,7 +70,7 @@ Flags are present only when true. List order = priority order.
 
 | Field | Type | Notes |
 |---|---|---|
-| role | string | Icy Veins only: primary / optional / alternative |
+| role | string | Icy Veins: primary / optional / alternative. D4Guides: alternative, on talisman charms the guide lists as alternates |
 | affix_id | string | In a stat entry: raw source stat id (Mobalytics) |
 | range | string | In a stat entry: value range text (D4Guides) |
 | implicit_stats | string[] | Implicit stat ids (Mobalytics) |
@@ -81,3 +81,7 @@ Flags are present only when true. List order = priority order.
 | sockets | string[] | Gem / runeword column text (Icy Veins) |
 
 Sources: maxroll.gg, d4builds.gg, icy-veins.com, mobalytics.gg, d4guides.gg (each in its own folder, same file names). `variant` may be `(all variants)` for talisman records of sources without per-variant talismans.
+
+## Source errors file
+
+`s<season>/source-errors.json` (optional) lists confirmed errors in a site's own data, which are kept as scraped. It is a JSON array of `{ "url", "variant", "item", "note" }`, one entry per duplicate item in a build variant. See "Duplicate items" in `DEVELOPMENT.md`.

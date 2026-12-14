@@ -30,3 +30,8 @@ Notes
 - Marker position (masterwork/tempered following the affix) is inferred from page text order.
 - last_updated is the guide page's own dateModified metadata, read 2026-12-13/14; also present in s16/builds.jsonl.
 - Correction 2026-12-14: set_charm is limited to Berú\/Fer\/Linta\/Mlor\/Phoba pieces; other named charm items are unique_charm.
+
+## Manual corrections (s16)
+
+- Auradin: `class` was `unknown`; set to `paladin` in the build and its item records.
+- Divine Lance Paladin: removed 28 item records that repeated earlier records of the same build exactly (a scrape artifact).

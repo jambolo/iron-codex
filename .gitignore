@@ -164,3 +164,7 @@ dist/
 
 # VS Code
 .vscode/
+
+# Generated season databases (pnpm tool:build-db)
+public/data/*
+!public/data/.gitkeep
