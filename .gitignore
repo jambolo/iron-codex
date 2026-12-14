@@ -159,9 +159,6 @@ vite.config.ts.timestamp-*
 # TypeScript build output
 dist/
 
-# TypeDoc output
-docs/
-
 # Claude AI
 .claude/
 
