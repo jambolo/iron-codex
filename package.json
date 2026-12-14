@@ -13,8 +13,8 @@
     "dev": "vite",
     "build:web": "pnpm build && pnpm tool:build-db && vite build",
     "preview": "vite preview",
-    "tool:greet": "node dist/tools/greet.js",
-    "tool:build-db": "node dist/tools/build-db.js"
+    "tool:build-db": "node dist/tools/build-db.js",
+    "tool:query": "node dist/tools/query.js"
   },
   "keywords": [],
   "author": "",

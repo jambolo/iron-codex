@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { buildSeason, foldName, normalizeSlot, type SourceInput } from './season-db.js';
+import { foldName } from '../db.js';
+import { buildSeason, normalizeSlot, type SourceInput } from './season-db.js';
 
 const T = '2026-12-10T00:00:00+00:00';
 

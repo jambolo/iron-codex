@@ -1,6 +1,8 @@
 import {
+  ALL_VARIANTS,
   CATEGORIES,
   CLASSES,
+  foldName,
   WEAPON_SLOTS,
   type Build,
   type Category,
@@ -29,8 +31,6 @@ export interface SeasonResult {
   errors: string[];
   warnings: string[];
 }
-
-export const ALL_VARIANTS = '(all variants)';
 
 type Kind = 'string' | 'int' | 'flag' | 'strings' | 'stats' | 'class' | 'category' | 'date';
 type Spec = Record<string, { kind: Kind; required?: true }>;
@@ -150,14 +150,6 @@ function parseLines(text: string, file: string, errors: string[]): { where: stri
   });
   return out;
 }
-
-// Name key used to detect spelling variants of one item across sources.
-export const foldName = (name: string): string =>
-  name
-    .normalize('NFD')
-    .replace(/\p{M}/gu, '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]/g, '');
 
 function stat(s: Rec): Stat {
   const out: Stat = { affix: s.affix as string };

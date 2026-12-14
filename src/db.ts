@@ -1,5 +1,16 @@
 // Season database schema, shared by the build-db tool and the website.
 
+// Variant name of a use that belongs to every variant of its build.
+export const ALL_VARIANTS = '(all variants)';
+
+// Name key used to detect spelling variants of one item across sources, and to search by name.
+export const foldName = (name: string): string =>
+  name
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, '');
+
 export const CLASSES = ['barbarian', 'druid', 'necromancer', 'paladin', 'rogue', 'sorcerer', 'spiritborn', 'warlock'] as const;
 export type ClassName = (typeof CLASSES)[number];
 

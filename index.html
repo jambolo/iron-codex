@@ -19,7 +19,36 @@
       <div class="ic-divider" role="presentation"><span></span></div>
     </section>
     <main class="ic-main">
-      <div id="app"></div>
+      <form class="ic-search" id="search" role="search">
+        <label class="ic-field">
+          <span class="ic-field__label">Item</span>
+          <input
+            id="item-query"
+            class="ic-input"
+            type="search"
+            placeholder="Harlequin Crest"
+            autocomplete="off"
+            spellcheck="false"
+            enterkeyhint="search"
+          />
+        </label>
+        <label class="ic-field">
+          <span class="ic-field__label">Class</span>
+          <select id="class-filter" class="ic-input"></select>
+        </label>
+        <label class="ic-field">
+          <span class="ic-field__label">Source</span>
+          <select id="source-filter" class="ic-input"></select>
+        </label>
+      </form>
+      <p class="ic-status" id="status">Loading the build database&hellip;</p>
+      <div class="ic-columns" id="columns" hidden>
+        <nav class="ic-panel ic-items" aria-label="Matching items">
+          <h2 class="ic-items__heading" id="items-heading">Items</h2>
+          <ul class="ic-items__list" id="items"></ul>
+        </nav>
+        <section class="ic-panel ic-results" id="results" aria-live="polite"></section>
+      </div>
     </main>
     <footer class="ic-footer">
       Iron Codex is an unofficial fan-made tool for Diablo® IV. It is not affiliated with or endorsed by Blizzard Entertainment,

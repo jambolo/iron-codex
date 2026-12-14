@@ -13,8 +13,9 @@ pnpm install
 
 - `src/` holds the TypeScript source. Both builds use it.
   - `src/main.ts` is the browser entry point, bundled by Vite.
-  - `src/index.ts` holds code shared by the browser app and the CLI tools.
+  - `src/index.ts` is the package entry point. It re-exports the shared code, `src/db.ts` and `src/query.ts`.
   - `src/db.ts` holds the season database types, shared by `build-db` and the website.
+  - `src/query.ts` holds the item-to-build queries, shared by the website and `query`. It has no DOM or Node code.
   - `src/tools/` holds the Node.js CLI entry points.
   - `src/styles/theme.css` holds the brand tokens and component styles.
 - `index.html` is the website's home page. `docs/branding/index.html` is the brand guide page.
@@ -30,6 +31,8 @@ pnpm dev
 ```
 
 The app is at `/` and the brand guide at `/docs/branding/`.
+
+The page loads the newest season, lists its items most used first, and shows every build that uses the selected one, grouped by class and linked to the source guide. The search box matches part of a name, ignoring case, accents and punctuation, and the class and source menus narrow both the item list and the builds. The selected item is kept in the url as `#item=<name>`, so a result can be linked to.
 
 Static data goes in `public/data/` and is loaded at runtime with ``fetch(`${import.meta.env.BASE_URL}data/<file>`)``, which keeps it out of the JS bundle.
 
@@ -49,10 +52,14 @@ Build first, then run a tool through its `package.json` script:
 
 ```sh
 pnpm build
-pnpm tool:greet [name]
+pnpm tool:query "Harlequin Crest"
 ```
 
 To add a tool, create `src/tools/<name>.ts` and add a `"tool:<name>": "node dist/tools/<name>.js"` script.
+
+### query
+
+The end-user tool. Its usage and options are in [README.md](README.md#query-options).
 
 ## Season database
 
@@ -214,8 +221,8 @@ Prettier skips Markdown and YAML files (see `.prettierignore`).
 
 ```sh
 pnpm test                                    # all tests
-pnpm test src/index.test.ts                  # one file
-pnpm test src/index.test.ts -t "greets by name"   # one test
+pnpm test src/query.test.ts                  # one file
+pnpm test src/query.test.ts -t "matches part of a name"   # one test
 pnpm coverage                                # lcov report in coverage/
 ```
 

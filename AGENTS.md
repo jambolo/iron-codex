@@ -14,4 +14,4 @@ This file provides guidance to AI coding agents (Claude Code and others) working
 - Style with the `--ic-*` tokens and `.ic-*` classes from `src/styles/theme.css`, never with literal colors or font names.
 - `public/favicon.svg` is a copy of `docs/branding/mark.svg`. Update both together.
 - The look is inspired by Diablo IV, but every asset must be original. Follow the Legal section of the brand guide strictly. Never add Blizzard logos, fonts, textures, screenshots, icons or art.
-- The app logic is still scaffolding (`greet`).
+- The item-to-build queries live in `src/query.ts`, shared by the browser app (`src/main.ts`) and the `query` CLI tool. Keep them free of DOM and Node APIs.
