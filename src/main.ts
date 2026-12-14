@@ -1,3 +1,4 @@
+import './styles/theme.css';
 import { greet } from './index.js';
 
 // Browser entry point

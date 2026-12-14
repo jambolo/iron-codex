@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Iron Codex">
+  <defs>
+    <linearGradient id="ic-bronze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9a85a"/>
+      <stop offset="0.5" stop-color="#b07a28"/>
+      <stop offset="1" stop-color="#5c3d1a"/>
+    </linearGradient>
+    <radialGradient id="ic-iron" cx="0.5" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#2d2722"/>
+      <stop offset="1" stop-color="#0d0a09"/>
+    </radialGradient>
+    <linearGradient id="ic-gem" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0402a"/>
+      <stop offset="0.45" stop-color="#9c0f0b"/>
+      <stop offset="1" stop-color="#3b0510"/>
+    </linearGradient>
+  </defs>
+  <!-- Pointed-arch iron plate with bronze rim -->
+  <path d="M32 2C42 9 54 11 59 13V36C59 48 47 56 32 62C17 56 5 48 5 36V13C10 11 22 9 32 2Z" fill="url(#ic-bronze)"/>
+  <path d="M32 6.5C41 12.5 51 14.5 55 16V36C55 45.5 45 52.5 32 57.5C19 52.5 9 45.5 9 36V16C13 14.5 23 12.5 32 6.5Z" fill="url(#ic-iron)"/>
+  <!-- Codex: cover, spine, page edge -->
+  <rect x="21" y="17" width="23" height="30" rx="1.5" fill="#231e1a" stroke="url(#ic-bronze)" stroke-width="1.6"/>
+  <rect x="18" y="17" width="4.5" height="30" rx="1.2" fill="url(#ic-bronze)"/>
+  <path d="M44 19.5V44.5" stroke="#d6cbb0" stroke-opacity="0.35" stroke-width="1"/>
+  <!-- Corner guards -->
+  <path d="M44 17H38.5L44 22.5Z M44 47H38.5L44 41.5Z" fill="url(#ic-bronze)"/>
+  <!-- Iron clasp band -->
+  <rect x="18" y="29.5" width="28" height="5" fill="#33424a" stroke="#15110f" stroke-width="0.8"/>
+  <!-- Blood gem -->
+  <path d="M32 23.5L38 32L32 40.5L26 32Z" fill="url(#ic-gem)" stroke="#15110f" stroke-width="1"/>
+  <path d="M32 25.5L35 30L32 31Z" fill="#ffd2c4" fill-opacity="0.55"/>
+</svg>

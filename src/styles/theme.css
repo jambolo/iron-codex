@@ -1,0 +1,337 @@
+@import '@fontsource/cinzel-decorative/700.css';
+@import '@fontsource/cinzel/400.css';
+@import '@fontsource/cinzel/600.css';
+@import '@fontsource/alegreya-sans/400.css';
+@import '@fontsource/alegreya-sans/400-italic.css';
+@import '@fontsource/alegreya-sans/500.css';
+@import '@fontsource/alegreya-sans/700.css';
+
+/* Iron Codex brand tokens */
+:root {
+  color-scheme: dark;
+
+  /* Surfaces: warm soot and stone */
+  --ic-abyss: #0d0a09;
+  --ic-soot-900: #120e0c;
+  --ic-soot-800: #1a1613;
+  --ic-soot-700: #231e1a;
+  --ic-soot-600: #2d2722;
+
+  /* Aged leather */
+  --ic-leather-900: #2f201d;
+  --ic-leather-700: #45352e;
+  --ic-leather-500: #5e5043;
+  --ic-leather-300: #8a8068;
+  --ic-leather-100: #a39d82;
+
+  /* Tarnished frame metal (cool slate-teal) */
+  --ic-frame-dark: #1c2827;
+  --ic-frame: #33424a;
+  --ic-frame-light: #56636e;
+
+  /* Blood, rust, and ember gold */
+  --ic-blood-900: #3b0510;
+  --ic-blood-700: #5c0a06;
+  --ic-blood: #9c0f0b;
+  --ic-rust: #742009;
+  --ic-ember-gold: #b07a28;
+  --ic-ember: #e3a878;
+
+  /* Text */
+  --ic-bone: #f4f1e6;
+  --ic-ivory: #d6cbb0;
+  --ic-tallow: #b9aa92;
+  --ic-ash: #8a8682;
+
+  /* Item categories */
+  --ic-unique: #d4a865;
+  --ic-mythic: #c07cff;
+  --ic-seal: #5fb3a8;
+
+  /* Gradients */
+  --ic-grad-primary: linear-gradient(180deg, rgb(59 5 16 / 0.8) 0%, rgb(116 32 9 / 0.55) 50%, #b07a28 100%);
+  --ic-grad-primary-hover: linear-gradient(180deg, rgb(176 122 40 / 0.85), rgb(176 122 40 / 0.9));
+  --ic-grad-secondary: linear-gradient(180deg, rgb(47 32 29 / 0.6) 0%, rgb(94 80 67 / 0.55) 50%, #a39d82 100%);
+  --ic-grad-wordmark: linear-gradient(180deg, #f0d08a 0%, #c4924a 55%, #7a5224 100%);
+
+  /* Procedural grain, used in place of photographic textures */
+  --ic-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.4 0 0 0 0 0.3 0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+
+  /* Type */
+  --ic-font-wordmark: 'Cinzel Decorative', 'Cinzel', Georgia, serif;
+  --ic-font-display: 'Cinzel', Georgia, serif;
+  --ic-font-body: 'Alegreya Sans', 'Segoe UI', sans-serif;
+
+  /* Shape */
+  --ic-radius: 0;
+  --ic-hairline: 1px solid rgb(255 255 255 / 0.15);
+  --ic-shadow: 0 2px 0 #000, 0 10px 30px rgb(0 0 0 / 0.65);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Page: dark leather-like ground with side vignettes and a soft center glow */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(50% 50% at 50% 40%, rgb(255 255 255 / 0.07), transparent 100%),
+    linear-gradient(90deg, #000 0%, transparent 25%, transparent 75%, #000 100%),
+    linear-gradient(rgb(0 0 0 / 0.25), rgb(0 0 0 / 0.25)), var(--ic-grain), var(--ic-leather-900);
+  background-attachment: fixed;
+  color: var(--ic-bone);
+  font-family: var(--ic-font-body);
+  font-weight: 500;
+  font-size: 1.125rem;
+  line-height: 1.45;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--ic-font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  line-height: 1.15;
+  color: var(--ic-bone);
+}
+
+h1 {
+  font-size: 2.75rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+}
+
+h3 {
+  font-size: 1.125rem;
+  color: var(--ic-ivory);
+}
+
+p {
+  color: var(--ic-ivory);
+}
+
+a {
+  color: var(--ic-ember);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--ic-ivory);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ic-bone);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--ic-soot-700);
+}
+
+/* Wordmark text */
+.ic-wordmark {
+  font-family: var(--ic-font-wordmark);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--ic-grad-wordmark);
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 #000);
+}
+
+/* Ornamental divider: rule with a center lozenge */
+.ic-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 2rem 0;
+  border: 0;
+}
+
+.ic-divider::before,
+.ic-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--ic-frame-light));
+}
+
+.ic-divider::after {
+  background: linear-gradient(90deg, var(--ic-frame-light), transparent);
+}
+
+.ic-divider > span {
+  width: 9px;
+  height: 9px;
+  rotate: 45deg;
+  background: var(--ic-blood);
+  border: 1px solid var(--ic-ember-gold);
+}
+
+/* Panels: soot plate inside a tarnished double frame with corner studs */
+.ic-panel {
+  position: relative;
+  background: linear-gradient(180deg, var(--ic-soot-700), var(--ic-soot-900));
+  border: 1px solid var(--ic-frame);
+  box-shadow:
+    inset 0 0 0 3px var(--ic-soot-900),
+    inset 0 0 0 4px var(--ic-frame-dark),
+    var(--ic-shadow);
+  padding: 1.5rem 1.75rem;
+}
+
+.ic-panel::before,
+.ic-panel::after {
+  content: '';
+  position: absolute;
+  top: -4px;
+  width: 7px;
+  height: 7px;
+  rotate: 45deg;
+  background: var(--ic-frame-light);
+  border: 1px solid var(--ic-soot-900);
+}
+
+.ic-panel::before {
+  left: -4px;
+}
+
+.ic-panel::after {
+  right: -4px;
+}
+
+/* Buttons */
+.ic-button {
+  font-family: var(--ic-font-display);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ic-bone);
+  text-shadow: 0 1px 2px #000;
+  background: var(--ic-grad-primary), var(--ic-grain), var(--ic-blood);
+  border: var(--ic-hairline);
+  padding: 0.75em 1.75em;
+  cursor: pointer;
+  box-shadow: var(--ic-shadow);
+}
+
+.ic-button:hover {
+  background: var(--ic-grad-primary-hover), var(--ic-grad-primary), var(--ic-grain), var(--ic-blood);
+  border-color: rgb(255 255 255 / 0.3);
+}
+
+.ic-button:active {
+  background: var(--ic-grad-primary), var(--ic-grain), var(--ic-blood-700);
+}
+
+.ic-button--secondary {
+  background: var(--ic-grad-secondary), var(--ic-grain), var(--ic-leather-700);
+  border-color: transparent;
+}
+
+.ic-button--secondary:hover {
+  background: linear-gradient(var(--ic-leather-100), var(--ic-leather-100)), var(--ic-leather-700);
+  color: var(--ic-soot-900);
+  text-shadow: none;
+}
+
+.ic-button:disabled {
+  background: linear-gradient(180deg, #aeaeae33, transparent), var(--ic-soot-600);
+  color: var(--ic-ash);
+  cursor: not-allowed;
+}
+
+/* Inputs */
+.ic-input {
+  font: inherit;
+  color: var(--ic-bone);
+  background: rgb(0 0 0 / 0.45);
+  border: 1px solid rgb(255 255 255 / 0.3);
+  padding: 0.55em 0.8em;
+}
+
+.ic-input:hover {
+  border-color: rgb(255 255 255 / 0.6);
+}
+
+.ic-input:focus {
+  border-color: rgb(255 255 255 / 0.8);
+  outline: none;
+}
+
+/* Item category text */
+.ic-unique {
+  color: var(--ic-unique);
+}
+
+.ic-mythic {
+  color: var(--ic-mythic);
+}
+
+.ic-seal {
+  color: var(--ic-seal);
+}
+
+/* Site chrome */
+.ic-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  height: 4rem;
+  padding: 0 1.5rem;
+  background: linear-gradient(180deg, var(--ic-soot-900), rgb(18 14 12 / 0.92));
+  border-bottom: 1px solid var(--ic-frame-dark);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.6);
+}
+
+.ic-header img {
+  width: 40px;
+  height: 40px;
+}
+
+.ic-header .ic-wordmark {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.ic-hero {
+  text-align: center;
+  padding: 4.5rem 1.5rem 2rem;
+}
+
+.ic-hero h1 {
+  margin: 0 0 0.75rem;
+}
+
+.ic-tagline {
+  margin: 0;
+  color: var(--ic-ivory);
+  font-size: 1.3rem;
+  font-style: italic;
+}
+
+.ic-main {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0 1.5rem 3rem;
+}
+
+.ic-footer {
+  padding: 2rem 1.5rem 3rem;
+  background: rgb(0 0 0 / 0.55);
+  border-top: 1px solid var(--ic-frame-dark);
+  color: var(--ic-ash);
+  font-size: 0.875rem;
+  text-align: center;
+}

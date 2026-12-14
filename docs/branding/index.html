@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d0a09" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/styles/theme.css" />
+    <title>Iron Codex · Brand Guide</title>
+    <style>
+      .guide section {
+        margin-bottom: 3rem;
+      }
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        align-items: center;
+      }
+      .swatches {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+        gap: 1rem;
+      }
+      .swatch {
+        border: 1px solid var(--ic-frame-dark);
+        background: var(--ic-soot-900);
+        font-size: 0.875rem;
+      }
+      .swatch div {
+        height: 4rem;
+      }
+      .swatch p {
+        margin: 0;
+        padding: 0.4rem 0.6rem;
+      }
+      .swatch code {
+        color: var(--ic-tallow);
+      }
+      .light {
+        background: var(--ic-bone);
+      }
+      .grain {
+        height: 6rem;
+        background: linear-gradient(90deg, #000, transparent 25%, transparent 75%, #000), var(--ic-grain), var(--ic-leather-900);
+        border: 1px solid var(--ic-frame-dark);
+      }
+      code {
+        font-family: ui-monospace, monospace;
+        font-size: 0.85em;
+      }
+      ul {
+        padding-left: 1.2rem;
+        color: var(--ic-ivory);
+      }
+      .note {
+        color: var(--ic-tallow);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="ic-header">
+      <img src="./mark.svg" alt="" />
+      <span class="ic-wordmark">Iron Codex</span>
+    </header>
+    <section class="ic-hero">
+      <h1>Brand guide</h1>
+      <p class="ic-tagline">Find every build that uses your item.</p>
+      <div class="ic-divider" role="presentation"><span></span></div>
+    </section>
+
+    <main class="ic-main guide">
+      <section>
+        <h2>Name &amp; voice</h2>
+        <div class="ic-panel">
+          <p><strong>Name:</strong> Iron Codex. Two words, title case. Use uppercase only in the wordmark and headings.</p>
+          <p><strong>Tagline:</strong> <em>Find every build that uses your item.</em></p>
+          <p>
+            <strong>Descriptor:</strong> Pick a <span class="ic-unique">unique</span>, a
+            <span class="ic-mythic">mythic unique</span>, or a <span class="ic-seal">talisman seal</span> and see every build that
+            uses it.
+          </p>
+          <p><strong>Voice:</strong> terse, grim, precise. Like a ledger kept in a crypt. No jokes in UI copy.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Logo</h2>
+        <div class="row">
+          <div class="ic-panel"><img src="./wordmark.svg" alt="Iron Codex wordmark" width="400" height="80" /></div>
+          <div class="ic-panel"><img src="./mark.svg" alt="Iron Codex mark" width="96" height="96" /></div>
+          <div class="ic-panel"><img src="/favicon.svg" alt="Favicon" width="32" height="32" /></div>
+          <div class="ic-panel light"><img src="./mark.svg" alt="Mark on light background" width="64" height="64" /></div>
+          <div class="ic-panel"><span class="ic-wordmark" style="font-size: 2rem">Iron Codex</span></div>
+        </div>
+        <ul>
+          <li>The mark is an iron codex with a blood gem, set in a pointed-arch plate with a bronze rim.</li>
+          <li>
+            In HTML, set the wordmark as live text with <code>.ic-wordmark</code>. Use the SVG only where CSS isn't available.
+          </li>
+          <li>
+            Minimum size: 16&nbsp;px for the mark, 160&nbsp;px wide for the wordmark. Clear space: one quarter of the mark's height.
+          </li>
+          <li>
+            Don't recolor or stretch the logo, add horns, flames, or dripping metal, or pair it with Blizzard logos or the "IV"
+            numeral.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Color</h2>
+        <h3>Soot &amp; stone</h3>
+        <div class="swatches">
+          <div class="swatch">
+            <div style="background: var(--ic-abyss)"></div>
+            <p>Abyss<br /><code>#0d0a09</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-soot-900)"></div>
+            <p>Soot 900<br /><code>#120e0c</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-soot-800)"></div>
+            <p>Soot 800<br /><code>#1a1613</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-soot-700)"></div>
+            <p>Soot 700<br /><code>#231e1a</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-soot-600)"></div>
+            <p>Soot 600<br /><code>#2d2722</code></p>
+          </div>
+        </div>
+        <h3>Aged leather</h3>
+        <div class="swatches">
+          <div class="swatch">
+            <div style="background: var(--ic-leather-900)"></div>
+            <p>Leather 900<br /><code>#2f201d</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-leather-700)"></div>
+            <p>Leather 700<br /><code>#45352e</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-leather-500)"></div>
+            <p>Leather 500<br /><code>#5e5043</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-leather-300)"></div>
+            <p>Leather 300<br /><code>#8a8068</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-leather-100)"></div>
+            <p>Leather 100<br /><code>#a39d82</code></p>
+          </div>
+        </div>
+        <h3>Tarnished frame</h3>
+        <div class="swatches">
+          <div class="swatch">
+            <div style="background: var(--ic-frame-dark)"></div>
+            <p>Frame Dark<br /><code>#1c2827</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-frame)"></div>
+            <p>Frame<br /><code>#33424a</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-frame-light)"></div>
+            <p>Frame Light<br /><code>#56636e</code></p>
+          </div>
+        </div>
+        <h3>Blood &amp; ember</h3>
+        <div class="swatches">
+          <div class="swatch">
+            <div style="background: var(--ic-blood-900)"></div>
+            <p>Blood 900<br /><code>#3b0510</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-blood-700)"></div>
+            <p>Blood 700<br /><code>#5c0a06</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-blood)"></div>
+            <p>Blood<br /><code>#9c0f0b</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-rust)"></div>
+            <p>Rust<br /><code>#742009</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-ember-gold)"></div>
+            <p>Ember Gold<br /><code>#b07a28</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-ember)"></div>
+            <p>Ember<br /><code>#e3a878</code></p>
+          </div>
+        </div>
+        <h3>Text</h3>
+        <div class="swatches">
+          <div class="swatch">
+            <div style="background: var(--ic-bone)"></div>
+            <p>Bone<br /><code>#f4f1e6</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-ivory)"></div>
+            <p>Ivory<br /><code>#d6cbb0</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-tallow)"></div>
+            <p>Tallow<br /><code>#b9aa92</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-ash)"></div>
+            <p>Ash<br /><code>#8a8682</code></p>
+          </div>
+        </div>
+        <h3>Item categories</h3>
+        <div class="swatches">
+          <div class="swatch">
+            <div style="background: var(--ic-unique)"></div>
+            <p class="ic-unique">Unique<br /><code>#d4a865</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-mythic)"></div>
+            <p class="ic-mythic">Mythic<br /><code>#c07cff</code></p>
+          </div>
+          <div class="swatch">
+            <div style="background: var(--ic-seal)"></div>
+            <p class="ic-seal">Talisman Seal<br /><code>#5fb3a8</code></p>
+          </div>
+        </div>
+        <ul>
+          <li>Page ground: Leather 900 with procedural grain, black side vignettes, and a faint center glow.</li>
+          <li>Headings: Bone. Body: Ivory. Secondary: Tallow. Fine print: Ash.</li>
+          <li>Links: Ember, with Ivory on hover. Blood is for fills only, never text.</li>
+          <li>Frames and dividers use tarnished slate, not gold.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Texture</h2>
+        <div class="grain"></div>
+        <p class="note">All texture is CSS or SVG noise (<code>--ic-grain</code>). No photographic or game textures.</p>
+      </section>
+
+      <section>
+        <h2>Typography</h2>
+        <div class="ic-panel">
+          <p class="ic-wordmark" style="font-size: 2.25rem; margin: 0">Iron Codex</p>
+          <p class="note">Wordmark · Cinzel Decorative 700, ember-gold gradient</p>
+          <div class="ic-divider" role="presentation"><span></span></div>
+          <h2 style="margin: 0">Heading · Cinzel 400</h2>
+          <p class="note">Uppercase, regular weight, tracking 0.04em. Buttons use 600 with tracking 0.08em.</p>
+          <div class="ic-divider" role="presentation"><span></span></div>
+          <p style="margin: 0">Body · Alegreya Sans 500. <em>Italic for taglines.</em> <strong>700 for emphasis.</strong></p>
+          <p class="note">All three fonts use the SIL Open Font License and are self-hosted with Fontsource.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Components</h2>
+        <div class="ic-panel">
+          <div class="row">
+            <button class="ic-button">Search builds</button>
+            <button class="ic-button ic-button--secondary">Filters</button>
+            <button class="ic-button" disabled>Disabled</button>
+            <input class="ic-input" placeholder="Item name…" />
+          </div>
+          <div class="ic-divider" role="presentation"><span></span></div>
+          <p class="note">
+            <code>.ic-panel</code> soot plate with a double frame and corner studs · <code>.ic-divider</code> ·
+            <code>.ic-button</code> / <code>--secondary</code> · <code>.ic-input</code>
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Legal</h2>
+        <div class="ic-panel">
+          <p>Put this disclaimer in the footer of every page:</p>
+          <p class="note">
+            Iron Codex is an unofficial fan-made tool for Diablo® IV. It is not affiliated with or endorsed by Blizzard
+            Entertainment, Inc. Diablo is a trademark of Blizzard Entertainment, Inc.
+          </p>
+          <ul>
+            <li>Mention the game by name only in plain text, to say what the tool is for.</li>
+            <li>
+              Don't use Blizzard logos, the Diablo or Diablo IV wordmarks, game fonts (Exocet, Old Fenris), button or leather
+              texture images, screenshots, item icons, or character art.
+            </li>
+            <li>The look is evoked with original tokens, free fonts, and procedural texture only.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="ic-footer">
+      Iron Codex is an unofficial fan-made tool for Diablo® IV. It is not affiliated with or endorsed by Blizzard Entertainment,
+      Inc. Diablo is a trademark of Blizzard Entertainment, Inc.
+    </footer>
+  </body>
+</html>

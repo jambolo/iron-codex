@@ -1,14 +1,16 @@
-# Diablo 4 Reverse Item Lookup
+<p align="center">
+  <img src="docs/branding/banner.svg" alt="Iron Codex: Find every build that uses your item." width="100%" />
+</p>
 
-Browser app with Node.js CLI tools.
+<p align="center">
+  <a href="https://github.com/jambolo/iron-codex/actions/workflows/ci.yml"><img src="https://github.com/jambolo/iron-codex/actions/workflows/ci.yml/badge.svg?branch=master" alt="CI" /></a>
+  <a href="https://codecov.io/gh/jambolo/iron-codex"><img src="https://codecov.io/gh/jambolo/iron-codex/branch/develop/graph/badge.svg" alt="codecov" /></a>
+</p>
 
-## Usage
+Pick a unique, a mythic unique, or a talisman seal and see every build that uses it. The project is a browser app with Node.js CLI tools.
 
-- `pnpm dev` — run the browser app (Vite)
-- `pnpm build:web` — build the browser app to `dist/web/`
-- `pnpm build` — compile TypeScript to `dist/`
-- `pnpm tool:greet [name]` — run a CLI tool (after `pnpm build`)
+See [DEVELOPMENT.md](DEVELOPMENT.md) for build and development instructions.
 
-Static data goes in `public/data/` and is loaded at runtime with `fetch(`${import.meta.env.BASE_URL}data/<file>`)`, keeping it out of the JS bundle.
+---
 
-CI deploys the website to GitHub Pages on pushes to `master`.
+Iron Codex is an unofficial fan-made tool for Diablo® IV. It is not affiliated with or endorsed by Blizzard Entertainment, Inc. Diablo is a trademark of Blizzard Entertainment, Inc.
